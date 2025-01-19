@@ -5,7 +5,7 @@ Talk 1: Designing Success: From Graphic Multimedia to Leading Projects
 
 ![assg 3 1](https://github.com/user-attachments/assets/a62f7ebd-57aa-43a3-8c2e-1d369330af0f)
 
-> Mr. Hakimi emphasized the importance of both technical and management skills for success in IT. Key skills include programming in C++, Python, Java, expertise in GitHub, and understanding security threats like SQL injection. Strong problem-solving abilities and continuous learning are crucial. Besides, for project management, effective communication, leadership, and familiarity with Agile, Waterfall, and DevOps methodologies are essential. Gaining technical experience as a programmer helps in understanding the software development lifecycle and technical challenges.
+> Mr. Hakimi highlighted that success in IT requires both technical and management skills. Key technical skills include programming in C++, Python, Java, expertise in GitHub, and understanding security threats like SQL injection. Strong problem-solving abilities and continuous learning are crucial. For project management, effective communication, leadership, and familiarity with Agile, Waterfall, and DevOps are essential. Gaining technical experience as a programmer helps in understanding the software development lifecycle and technical challenges.
 
 Talk 2: Preparing for Entrepreneurship in IT: Essential Skills and Strategies 
 for University Students
